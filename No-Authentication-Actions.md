@@ -2,7 +2,7 @@ No-Authentication Actions are used if not all parameters that identify a user ar
 
 # Register
 ```java
-AemsRegisterAction register = new AemsRegisterAction();
+AemsRegisterAction register = new AemsRegisterAction(EncryptionType.AES);
 register.setUsername("Username");
 register.setPassword("secret");
 register.setEmail("useremail@mail.com");
@@ -24,8 +24,7 @@ Result:
 
 # Login
 ```java
-// could also use AemsLoginAction(username, password);
-AemsLoginAction login = new AemsLoginAction();
+AemsLoginAction login = new AemsLoginAction(EncryptionType.AES);
 login.setUsername("Username");
 login.setPassword("secret");
 ```
